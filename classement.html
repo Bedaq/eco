@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Classement – EcoChallenge</title>
+    <meta
+      name="description"
+      content="EcoChallenge : relevez des défis écologiques au quotidien."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body data-page="classement">
+    <main id="main">
+      <section class="page-top">
+        <div class="wrap">
+          <h1>Classement</h1>
+          <p>
+            Un classement ludique de participants fictifs. Votre profil local
+            est mis en évidence.
+          </p>
+        </div>
+      </section>
+      <section class="sec olive">
+        <div class="wrap">
+          <p
+            id="myrank"
+            class="label"
+            style="margin-bottom: 2rem"
+            role="status"
+          ></p>
+          <div class="podium" id="podium"></div>
+          <div class="tbl">
+            <table>
+              <caption
+                class="label"
+                style="text-align: left; padding: 1rem 1.5rem"
+              >
+                Participants (données fictives)
+              </caption>
+              <thead>
+                <tr>
+                  <th scope="col">Rang</th>
+                  <th scope="col">Participant</th>
+                  <th scope="col">Points</th>
+                  <th scope="col">Tendance</th>
+                </tr>
+              </thead>
+              <tbody id="tbody"></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+    </main>
+    <script src="app.js"></script>
+  </body>
+</html>

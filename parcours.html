@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Mon parcours – EcoChallenge</title>
+    <meta
+      name="description"
+      content="EcoChallenge : relevez des défis écologiques au quotidien."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body data-page="parcours">
+    <main id="main">
+      <section class="page-top">
+        <div class="wrap">
+          <h1>Mon parcours</h1>
+          <p>Suivez vos défis commencés, terminés et abandonnés.</p>
+        </div>
+      </section>
+      <section class="sec olive">
+        <div class="wrap">
+          <p class="label">Total de points acquis</p>
+          <p class="points" id="pts">0</p>
+          <div
+            class="bar"
+            id="bar"
+            role="progressbar"
+            aria-valuemin="0"
+            aria-valuemax="300"
+            aria-label="Progression vers les badges"
+          >
+            <i></i>
+          </div>
+          <p id="next" style="margin-top: 0.8rem; font-weight: 700"></p>
+          <div class="badges" id="badges"></div>
+          <div class="cols" id="lists"></div>
+        </div>
+      </section>
+    </main>
+    <script src="app.js"></script>
+  </body>
+</html>

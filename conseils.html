@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Conseils et contact – EcoChallenge</title>
+    <meta
+      name="description"
+      content="EcoChallenge : relevez des défis écologiques au quotidien."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body data-page="conseils">
+    <main id="main">
+      <section class="page-top">
+        <div class="wrap">
+          <h1>Conseils</h1>
+          <p>
+            Des informations pratiques pour agir au quotidien, un quiz pour
+            tester vos connaissances et un formulaire de contact.
+          </p>
+        </div>
+      </section>
+      <section class="sec olive">
+        <div class="wrap">
+          <div class="head-row">
+            <h3 style="font-size: 4rem">Fiches conseils</h3>
+            <select id="tipcat" aria-label="Catégorie"></select>
+          </div>
+          <div class="grid" id="tips"></div>
+        </div>
+      </section>
+      <section class="sec sage">
+        <div class="wrap two">
+          <div>
+            <h3 style="font-size: 4rem; margin-bottom: 1.5rem">Quiz</h3>
+            <form id="quiz" novalidate>
+              <div id="quiz-qs"></div>
+              <button class="btn" type="submit">Corriger</button>
+              <p id="qres" role="status" style="margin-top: 1rem"></p>
+            </form>
+          </div>
+          <div id="contact">
+            <h3 style="font-size: 4rem; margin-bottom: 1.5rem">Contact</h3>
+            <form id="cform" novalidate>
+              <div class="field">
+                <label for="cn">Nom</label
+                ><input id="cn" autocomplete="name" /><span
+                  class="err"
+                  id="ecn"
+                ></span>
+              </div>
+              <div class="field">
+                <label for="ce">Email</label
+                ><input id="ce" type="email" autocomplete="email" /><span
+                  class="err"
+                  id="ece"
+                ></span>
+              </div>
+              <div class="field">
+                <label for="cs">Sujet</label><input id="cs" /><span
+                  class="err"
+                  id="ecs"
+                ></span>
+              </div>
+              <div class="field">
+                <label for="cm">Message</label><textarea id="cm"></textarea
+                ><span class="err" id="ecm"></span>
+              </div>
+              <button class="btn" type="submit">Envoyer</button>
+              <p id="cok" role="status"></p>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+    <script src="app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Défis – EcoChallenge</title>
+    <meta
+      name="description"
+      content="EcoChallenge : relevez des défis écologiques au quotidien."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body data-page="defis">
+    <main id="main">
+      <section class="page-top">
+        <div class="wrap">
+          <h1>Défis</h1>
+          <p>
+            Découvrez des actions écologiques concrètes. Filtrez, triez et
+            ajoutez-les à votre parcours.
+          </p>
+        </div>
+      </section>
+      <section class="sec olive">
+        <div class="wrap">
+          <div class="tools" role="search">
+            <input
+              id="q"
+              type="search"
+              placeholder="Rechercher un mot-clé"
+              aria-label="Rechercher"
+            />
+            <select id="fc" aria-label="Catégorie"></select>
+            <select id="fd" aria-label="Difficulté"></select>
+            <select id="sort" aria-label="Trier par">
+              <option value="id">Tri : par défaut</option>
+              <option value="pts">Tri : points décroissants</option>
+              <option value="duree">Tri : durée croissante</option>
+            </select>
+          </div>
+          <p
+            class="label"
+            id="count"
+            role="status"
+            style="margin-bottom: 1.5rem"
+          ></p>
+          <div class="grid" id="list"></div>
+        </div>
+      </section>
+      <dialog id="dlg" aria-label="Détails du défi"><div id="dc"></div></dialog>
+    </main>
+    <script src="app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Accueil – EcoChallenge</title>
+    <meta
+      name="description"
+      content="EcoChallenge : relevez des défis écologiques au quotidien."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body data-page="home">
+    <main id="main">
+      <section class="hero" aria-labelledby="t">
+        <div class="fl a" aria-hidden="true"><div class="fi">🌿</div></div>
+        <div class="fl b" aria-hidden="true"><div class="fi">💧</div></div>
+        <div class="fl c" aria-hidden="true"><div class="fi">♻️</div></div>
+        <h1 id="t" class="big" aria-label="Eco">ECO</h1>
+        <p class="sub rv in">Challenge</p>
+        <div class="hero-foot">
+          <p>
+            Des défis réalisables au quotidien, un système de points fictif et
+            un tableau de progression pour agir ensemble.
+          </p>
+          <p class="label">Projet pédagogique<br />Sousse, Tunisie</p>
+          <a class="btn" href="defis.html">Commencer</a>
+        </div>
+      </section>
+      <section class="sec olive" aria-labelledby="c">
+        <div class="wrap">
+          <div class="head-row rv">
+            <h2 id="c">Cinq terrains d’action</h2>
+            <a class="btn round" href="defis.html">Tous les défis</a>
+          </div>
+          <div id="weekly" class="weekly rv" aria-live="polite"></div>
+          <div class="grid" id="cats" style="margin-top: 3rem"></div>
+          <p class="label" style="margin-top: 4rem">
+            Statistiques globales fictives (simulation)
+          </p>
+          <div class="stats" id="stats"></div>
+        </div>
+      </section>
+    </main>
+    <script src="app.js"></script>
+  </body>
+</html>
